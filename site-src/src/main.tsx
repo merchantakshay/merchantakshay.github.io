@@ -18,6 +18,7 @@ import "./styles/work.css";
 import "./styles/site-standards.css";
 import "./styles/topbar.css";
 import "./styles/editorial-refinement.css";
+import "./styles/home-collage.css";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode><App /></React.StrictMode>,
