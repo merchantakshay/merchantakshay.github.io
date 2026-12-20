@@ -1,0 +1,71 @@
+/* Four overlapping prints share the original homepage portrait area. */
+.editorial-v2 .frontpage-hero {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 46px;
+}
+.frontpage-collage {
+  position: relative;
+  width: min(100%, 360px);
+  aspect-ratio: 4 / 5;
+  justify-self: end;
+  margin: 0 12px 0 0;
+}
+.frontpage-collage .frontpage-photo {
+  position: absolute;
+  margin: 0;
+  padding: 7px 7px 12px;
+  border: 1px solid #d6cebe;
+  background: #faf7ef;
+  box-shadow: 4px 5px 0 #ddd6c780;
+}
+.frontpage-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: 50% 25%;
+}
+.frontpage-photo--seated {
+  width: 48%;
+  left: 4%;
+  top: 1%;
+  transform: rotate(-11deg);
+  z-index: 1;
+}
+.frontpage-photo--moon {
+  width: 56%;
+  left: 43%;
+  top: 7%;
+  transform: rotate(7deg);
+  z-index: 2;
+}
+.frontpage-photo--formal {
+  width: 60%;
+  left: 0;
+  top: 29%;
+  transform: rotate(-5deg);
+  z-index: 3;
+}
+.frontpage-photo--pisa {
+  width: 49%;
+  right: 0;
+  top: 40%;
+  transform: rotate(9deg);
+  z-index: 4;
+}
+.frontpage-photo--seated img,
+.frontpage-photo--moon img {
+  object-position: 50% 100%;
+}
+@media (max-width: 800px) {
+  .editorial-v2 .frontpage-hero { gap: 30px; }
+  .frontpage-collage { margin-right: 7px; }
+}
+@media (max-width: 600px) {
+  .editorial-v2 .frontpage-hero { grid-template-columns: 1fr; gap: 25px; }
+  .frontpage-collage { width: min(94%, 300px); justify-self: center; margin: 0 auto; }
+  .frontpage-collage .frontpage-photo { padding: 6px 6px 10px; }
+  .frontpage-photo--formal { top: 28%; }
+  .frontpage-photo--pisa { top: 39%; }
+}
