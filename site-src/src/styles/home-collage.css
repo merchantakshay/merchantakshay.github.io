@@ -5,7 +5,7 @@
 }
 .frontpage-collage {
   position: relative;
-  width: min(100%, 360px);
+  width: min(100%, 390px);
   aspect-ratio: 4 / 5;
   justify-self: end;
   margin: 0 12px 0 0;
@@ -64,7 +64,7 @@
 }
 @media (max-width: 600px) {
   .editorial-v2 .frontpage-hero { grid-template-columns: 1fr; gap: 25px; }
-  .frontpage-collage { width: min(94%, 300px); justify-self: center; margin: 0 auto; }
+  .frontpage-collage { width: min(94%, 320px); justify-self: center; margin: 0 auto; }
   .frontpage-collage .frontpage-photo { padding: 6px 6px 10px; }
   .frontpage-photo--formal { top: 28%; }
   .frontpage-photo--pisa { top: 39%; }
